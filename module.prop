@@ -1,0 +1,6 @@
+id=C21y_GSI_Call_Fix
+name=UniSoc GSI Volte Call Fix
+version=v1.0
+versionCode=1
+author=:Deep(Black Shadow)
+description=Restores native VoLTE, ViLTE, VoWiFi and UT services on UniSoc GSI/Port ROMs by patching Spreadtrum IMS registration and radio flags.

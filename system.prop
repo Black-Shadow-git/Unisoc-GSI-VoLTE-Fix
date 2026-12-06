@@ -1,0 +1,29 @@
+# Enable VoLTE (required for AT&T - no CSFB support)
+persist.vendor.sys.volte.enable=true
+
+# Keep IMS bridge running for VoLTE support
+persist.vendor.sys.single.imsstack=true
+persist.sys.ims.vt_resolution=1
+persist.sys.support.vt=true
+
+# Ensure cellular data works
+ro.com.android.mobiledata=true
+
+# Keep radio stable
+vendor.ril.modem.assert=0
+persist.vendor.sys.modemreset=1
+
+# IMS settings
+persist.ims.apn=ims
+# Enable Video Calling (ViLTE)
+persist.dbg.vt_avail_ovr=1
+persist.dbg.volte_avail_ovr=1
+persist.radio.vt.enable=1
+# Enable VoWiFi
+persist.dbg.wfc_avail_ovr=1
+persist.sys.vowifi.enable=true
+persist.vendor.sys.vowifi.enable=true
+persist.sys.vowifi.whitelist=true
+persist.sys.vowifi.lab.sim=true
+persist.dbg.wfc_ims_mode=2
+persist.dbg.wfc_ims_roaming_mode=2
