@@ -41,6 +41,6 @@ If VoLTE drops on a secondary SIM (e.g., Airtel) while mobile data is active on 
 
 ---
 
-## Credits & Developer
-- **Author:** Deep (Black Shadow)
-- 
+### Credits & Developer
+- **Author:** Deep (Black-Shadow)
+- **Ported / Based on:** [Bocchi-The-Dev/X6525-ims](https://github.com/Bocchi-The-Dev/X6525-ims)
